@@ -34,8 +34,8 @@ Look at sex differences in main interaction model
 
 Run baseline correlations 
 
-*Subset data to look at only baseline data
-*Run baseline correlations of variables of interest 
+* Subset data to look at only baseline data
+* Run baseline correlations of variables of interest 
 
 # Demographics
 
