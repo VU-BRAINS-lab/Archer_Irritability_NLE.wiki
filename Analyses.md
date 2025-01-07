@@ -1,4 +1,4 @@
-In R, use this script: [Final Analyses](https://github.com/VU-BRAINS-lab/Archer_Irritability_NLE/blob/main/Final Analyses) to complete all analyses.
+In R, use this script: [Final_Analyses.R](https://github.com/VU-BRAINS-lab/Archer_Irritability_NLE/blob/main/Final_Analyses.R) to complete all analyses.
 
 # Prepare data 
 
