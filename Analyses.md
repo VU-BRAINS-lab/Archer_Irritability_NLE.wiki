@@ -1,11 +1,14 @@
 In R, use this script: [Final_Analyses.R](https://github.com/VU-BRAINS-lab/Archer_Irritability_NLE/blob/main/Final_Analyses.R) to complete all analyses.
 
-# Prepare data 
+
+# All models
+
+#Prepare data 
 
 * Load data
 * Create long variables for analyses 
 
-# Run longitudinal models and plot significant results
+#Run longitudinal models and plot significant results
 
 * Run models looking at trajectories of internalizing symptoms over time
 * Run models using parent-reported negative life events to predict internalizing symptoms, depressive symptoms, anxiety symptoms, and somatic symptoms 
