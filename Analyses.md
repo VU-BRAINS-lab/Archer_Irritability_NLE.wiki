@@ -36,3 +36,14 @@ Run baseline correlations
 
 *Subset data to look at only baseline data
 *Run baseline correlations of variables of interest 
+
+# Demographics
+
+In R, use this script: [Demographics.R](https://github.com/VU-BRAINS-lab/Archer_Irritability_NLE/blob/main/Demographics.R) to obtain the demographics for the final sample included in the primary analyses (N = 9,228).
+
+* Load cleaned data from the .csv file [Demographics.csv](https://github.com/VU-BRAINS-lab/Archer_Irritability_NLE/blob/main/Demographics.csv) 
+* Find mean and SD of sample age
+* Find number and percentage of each sex
+* Find number and percentage of each race/ethnicity category
+* Find number and percentage of each income category
+* Find number and percentage of each parental education category
