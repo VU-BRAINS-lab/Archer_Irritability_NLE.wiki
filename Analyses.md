@@ -1,3 +1,5 @@
+# Data preparation 
+
 In R, use this script: [Data_prep_int_irr_nle.R](https://github.com/VU-BRAINS-lab/Archer_Irritability_NLE/blob/main/Data_prep_int_irr_nle.R) to prepare the ABCD data for analyses.
 
 Prepare data for analyses
