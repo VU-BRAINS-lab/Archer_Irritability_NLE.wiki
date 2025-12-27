@@ -1,45 +1,85 @@
-In R, use this script: [Final_Analyses.R](https://github.com/VU-BRAINS-lab/Archer_Irritability_NLE/blob/main/Final_Analyses.R) to complete all analyses.
+In R, use this script: [Data_prep_int_irr_nle.R](https://github.com/VU-BRAINS-lab/Archer_Irritability_NLE/blob/main/Data_prep_int_irr_nle.R) to prepare the ABCD data for analyses.
 
+Prepare data for analyses
 
-# Final models
+* Load data
+* Generate the sum score for irritability at baseline and first-year follow-up
+* Generate the sum score for tonic and phasic irritability at baseline and follow-up
+* Get alpha for baseline and follow-up irritability measures 
+* Log-transform the parent and youth ple (NLE) variables due to skewness
+* Remove missing data to finalize and save sample for demographics 
+* Convert df_sub data from wide to long format
+* Save the final long format data
+
+Get descriptive statistics for first-year follow-up variables 
+
+* Subset long format data to include only first-year follow-up data
+* Select variables of interest and create correlation tables 
+* Find mean and standard deviations of variables of interest 
+
+In R, use these scripts: [Parent_analyses_int_irr_nle.R](https://github.com/VU-BRAINS-lab/Archer_Irritability_NLE/blob/main/Parent_analyses_int_irr_nle.R) and [Youth_analyses_int_irr_nle.R](https://github.com/VU-BRAINS-lab/Archer_Irritability_NLE/blob/main/Youth_analyses_int_irr_nle.R) complete all analyses.
+
+# Models using parent-reported negative life events 
 
 Prepare data 
 
 * Load data
-* Create long variables for analyses 
+* Verify variable types
+* Define meaningful values for negative life events for plotting
 
-Run longitudinal models and plot significant results
+Run moderation models at Year 1 and plot significant results
 
-* Run models looking at trajectories of internalizing symptoms over time
-* Run models using parent-reported negative life events to predict internalizing symptoms, depressive symptoms, anxiety symptoms, and somatic symptoms 
+* Run models looking at the relationship of overall irritability, tonic irritability, and phasic irritability with depressive, anxiety, and somatic symptoms moderated by endorsement of negative life events 
+ * Plot significant results
+
+Determine best fitting shape of symptoms
+
+* Plot symptom change over time 
+* Run linear, quadratic, and cubic models examining change over time of depressive, anxiety, and somatic symptoms 
+* Compare AIC/BIC/R-square of models for each symptom 
+
+Run longitudinal analyses and plot significant results 
+
+* Run models using baseline overall irritability, tonic irritability, and phasic irritability symptoms to predict depressive, anxiety, and somatic symptoms 
   * Plot significant results
-* Run models using youth-reported negative life events to predict internalizing symptoms, depressive symptoms, and anxiety symptoms
+* Run models using negative life events to predict depressive, anxiety, and somatic symptoms 
   * Plot significant results
-* Run models using parent-reported baseline irritability symptoms to predict internalizing symptoms, depressive symptoms, anxiety symptoms, and somatic symptoms 
-  * Plot significant results
-* Run models using the interaction of parent-reported negative life events and baseline irritability to predict internalizing symptoms, depressive symptoms, anxiety symptoms, and somatic symptoms 
-  * Plot significant results
-* Run models using the interaction of youth-reported negative life events and baseline irritability to predict internalizing symptoms, depressive symptoms, and anxiety symptoms
+* Run models using the interaction of negative life events and overall irritability, tonic irritability, and phasic irritability to predict depressive, anxiety, and somatic symptoms 
   * Plot significant results
 
-Run moderation model at Year 1 
+Look at sex differences in significant model 
 
-* Create summed irritability variable for year 1 
-* Run model looking at irritability's relationship with internalizing symptoms, depressive symptoms, and anxiety symptoms, moderated by endorsement of parent-reported negative life events
+* Run all significant models with sex as an added interaction term 
 
-Look at sex differences in main interaction model 
+# Models using youth-reported negative life events 
 
-* Create separate datasets of male and female participants 
-* Run all interaction models separately in the male and female participant datasets
+Prepare data 
 
-Run baseline correlations 
+* Load data
+* Verify variable types
+* Define meaningful values for negative life events for plotting
 
-* Subset data to look at only baseline data
-* Run baseline correlations of variables of interest 
+Run moderation models at Year 1 and plot significant results
+
+* Run models looking at the relationship of overall irritability, tonic irritability, and phasic irritability with depressive, anxiety, and somatic symptoms moderated by endorsement of negative life events 
+ * Plot significant results
+
+Run longitudinal analyses and plot significant results 
+
+* Run models using baseline overall irritability, tonic irritability, and phasic irritability symptoms to predict depressive, anxiety, and somatic symptoms 
+  * Plot significant results
+* Run models using negative life events to predict depressive, anxiety, and somatic symptoms 
+  * Plot significant results
+* Run models using the interaction of negative life events and overall irritability, tonic irritability, and phasic irritability to predict depressive, anxiety, and somatic symptoms 
+  * Plot significant results
+
+Look at sex differences in significant model 
+
+* Run all significant models with sex as an added interaction term 
 
 # Demographics
 
-In R, use this script: [Demographics.R](https://github.com/VU-BRAINS-lab/Archer_Irritability_NLE/blob/main/Demographics.R) to obtain the demographics for the final sample included in the primary analyses (N = 9,228).
+In R, use this script: [Demographics_int_irr_nle.R](https://github.com/VU-BRAINS-lab/Archer_Irritability_NLE/blob/main/Demographics_int_irr_nle.R) to obtain the demographics for the final sample included in the primary analyses (N = 9,710).
 
 * Load cleaned data
 * Find mean and SD of sample age
