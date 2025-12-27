@@ -11,12 +11,6 @@ Prepare data for analyses
 * Convert df_sub data from wide to long format
 * Save the final long format data
 
-Get descriptive statistics for first-year follow-up variables 
-
-* Subset long format data to include only first-year follow-up data
-* Select variables of interest and create correlation tables 
-* Find mean and standard deviations of variables of interest 
-
 In R, use these scripts: [Parent_analyses_int_irr_nle.R](https://github.com/VU-BRAINS-lab/Archer_Irritability_NLE/blob/main/Parent_analyses_int_irr_nle.R) and [Youth_analyses_int_irr_nle.R](https://github.com/VU-BRAINS-lab/Archer_Irritability_NLE/blob/main/Youth_analyses_int_irr_nle.R) complete all analyses.
 
 # Models using parent-reported negative life events 
@@ -77,9 +71,11 @@ Look at sex differences in significant model
 
 * Run all significant models with sex as an added interaction term 
 
-# Demographics
+# Descriptives
 
-In R, use this script: [Demographics_int_irr_nle.R](https://github.com/VU-BRAINS-lab/Archer_Irritability_NLE/blob/main/Demographics_int_irr_nle.R) to obtain the demographics for the final sample included in the primary analyses (N = 9,710).
+In R, use this script: [Descriptives_int_irr_nle.R](https://github.com/VU-BRAINS-lab/Archer_Irritability_NLE/blob/main/Descriptives_int_irr_nle.R) to obtain the demographics and descriptives statistics for the final sample included in the primary analyses (N = 9,710).
+
+Get demographic information
 
 * Load cleaned data
 * Find mean and SD of sample age
@@ -87,3 +83,8 @@ In R, use this script: [Demographics_int_irr_nle.R](https://github.com/VU-BRAINS
 * Find number and percentage of each race/ethnicity category
 * Find number and percentage of each income category
 * Find number and percentage of each parental education category
+
+Get correlations and descriptive statistics for first-year follow-up variables 
+
+* Select variables of interest and create correlation tables 
+* Find mean and standard deviations of variables of interest 
